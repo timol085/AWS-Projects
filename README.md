@@ -6,6 +6,7 @@ In this project, I created a few AWS Projects with the purpose to try out and le
 
 - [PartyRock Schedule Application](https://partyrock.aws/u/timol085/11t93xaOL/TaskFlow-Optimizer)
 - [Image label generator with Amazon Rekognition](https://github.com/timol085/AWS-Rekognition-Image)
+- [Text to speach with Amazon Polly](https://github.com/timol085/AWS-Polly-Narrator)
 
 <h2>Conclusion</h2>
 Still work in progress.
