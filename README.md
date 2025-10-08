@@ -1,6 +1,6 @@
-## AWS Projects
+## AWS Mini Projects
 
-In this project, I created a few AWS Projects with the purpose to try out and learn more about AWS
+In this project, I created a few mini AWS Projects with the purpose to try out and learn more about AWS
 
 <h2>Project List</h2>
 
